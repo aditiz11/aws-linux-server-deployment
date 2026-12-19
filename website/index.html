@@ -1,0 +1,173 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cloud Infrastructure Dashboard</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #0f172a;
+            color: #e2e8f0;
+            padding: 40px 20px;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: auto;
+        }
+
+        header {
+            margin-bottom: 35px;
+        }
+
+        header h1 {
+            font-size: 30px;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            color: #94a3b8;
+        }
+
+        .status {
+            display: inline-block;
+            margin-top: 18px;
+            padding: 8px 14px;
+            border-radius: 20px;
+            background: #064e3b;
+            color: #6ee7b7;
+            font-size: 13px;
+        }
+
+        .section-title {
+            font-size: 18px;
+            margin-bottom: 18px;
+        }
+
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+            gap: 18px;
+            margin-bottom: 35px;
+        }
+
+        .card {
+            background: #1e293b;
+            border: 1px solid #334155;
+            border-radius: 12px;
+            padding: 22px;
+        }
+
+        .card h3 {
+            color: #94a3b8;
+            font-size: 14px;
+            font-weight: normal;
+            margin-bottom: 14px;
+        }
+
+        .card p {
+            font-size: 24px;
+            font-weight: bold;
+        }
+
+        .details {
+            background: #1e293b;
+            border: 1px solid #334155;
+            border-radius: 12px;
+            padding: 24px;
+            margin-bottom: 25px;
+        }
+
+        .details p {
+            margin: 13px 0;
+            color: #cbd5e1;
+        }
+
+        .label {
+            color: #94a3b8;
+            display: inline-block;
+            width: 150px;
+        }
+
+        footer {
+            color: #64748b;
+            font-size: 13px;
+            text-align: center;
+            margin-top: 35px;
+        }
+
+        @media (max-width: 500px) {
+            body {
+                padding: 25px 15px;
+            }
+
+            header h1 {
+                font-size: 24px;
+            }
+
+            .label {
+                width: 115px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+
+        <header>
+            <h1>Cloud Infrastructure Dashboard</h1>
+            <p>AWS Linux Server Deployment Project</p>
+            <span class="status">● Server Status: Operational</span>
+        </header>
+
+        <h2 class="section-title">Infrastructure Overview</h2>
+
+        <div class="cards">
+            <div class="card">
+                <h3>Cloud Provider</h3>
+                <p>AWS</p>
+            </div>
+
+            <div class="card">
+                <h3>Compute Service</h3>
+                <p>EC2</p>
+            </div>
+
+            <div class="card">
+                <h3>Operating System</h3>
+                <p>Ubuntu Linux</p>
+            </div>
+
+            <div class="card">
+                <h3>Web Server</h3>
+                <p>Nginx</p>
+            </div>
+        </div>
+
+        <h2 class="section-title">Server Configuration</h2>
+
+        <div class="details">
+            <p><span class="label">Architecture</span> Cloud-based Linux server</p>
+            <p><span class="label">Network</span> Amazon Virtual Private Cloud</p>
+            <p><span class="label">Access Control</span> AWS Security Groups</p>
+            <p><span class="label">Web Protocol</span> HTTP</p>
+            <p><span class="label">Deployment</span> Automated using Bash</p>
+        </div>
+
+        <footer>
+            AWS Cloud Engineering Portfolio Project
+        </footer>
+
+    </div>
+</body>
+</html>

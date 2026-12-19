@@ -1,0 +1,21 @@
+# Environment variables and secrets
+.env
+.env.*
+
+# SSH private keys
+*.pem
+*.key
+
+# Terraform files
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+
+# Operating system files
+Thumbs.db
+.DS_Store
+
+# IDE settings
+.vscode/
+.idea/
