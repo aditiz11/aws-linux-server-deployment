@@ -281,7 +281,3 @@ No project-specific AWS infrastructure is intentionally left running.
 - Configure HTTPS using a domain and TLS certificate.
 
 ---
-
-**Author:** Aditi Yerra
-
-**GitHub Repository:** https://github.com/aditiz11/aws-linux-server-deployment
